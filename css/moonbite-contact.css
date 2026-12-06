@@ -185,3 +185,48 @@ main {
 .contact-box input[type="date"] {
     color-scheme: dark;
 }
+
+/* Center Contact Page Layout */
+
+.contact-heading {
+    text-align: center;
+    margin: 40px auto;
+}
+
+.contact-layout {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 35px;
+    width: 100%;
+}
+
+.contact-details {
+    width: 100%;
+    max-width: 650px;
+    text-align: center;
+    flex: none;
+}
+
+.contact-details p {
+    text-align: center;
+    margin: 12px auto;
+}
+
+.contact-form {
+    width: 100%;
+    max-width: 550px;
+    flex: none;
+    box-sizing: border-box;
+    margin: auto;
+}
+
+.contact-form button {
+    align-self: center;
+    width: 100%;
+}
+
+.contact-gallery {
+    text-align: center;
+}
