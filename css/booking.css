@@ -1,0 +1,143 @@
+.booking-card {
+    max-width: 850px;
+    margin: 50px auto;
+    padding: 35px;
+    border-radius: 20px;
+    background: rgba(255,255,255,0.04);
+    box-shadow: 0 10px 35px rgba(0,0,0,0.3);
+}
+
+#bookingForm {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.form-group label {
+    color: #e5b65c;
+    font-weight: 600;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #8b7045;
+    border-radius: 9px;
+    background: #302820;
+    color: white;
+    outline: none;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    border-color: #e5b65c;
+    box-shadow: 0 0 8px rgba(229,182,92,0.3);
+}
+
+.booking-btn {
+    background: #e5b65c;
+    color: #241a10;
+    padding: 14px;
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.booking-btn:hover {
+    background: #f5cf83;
+    transform: translateY(-2px);
+}
+
+@media (max-width: 600px) {
+    #bookingForm {
+        grid-template-columns: 1fr;
+    }
+
+    .booking-card {
+        margin: 20px 12px;
+        padding: 20px;
+    }
+}
+
+
+
+
+
+
+
+
+
+#bookingForm {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px;
+    align-items: start;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+    width: 100%;
+}
+
+.form-group label {
+    color: #e5b65c;
+    font-weight: 600;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 13px;
+    border: 1px solid #8b7045;
+    border-radius: 9px;
+    background: #302820;
+    color: white;
+}
+
+.form-group textarea {
+    min-height: 100px;
+    resize: vertical;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    border-color: #e5b65c;
+    outline: none;
+}
+
+.full-width {
+    grid-column: 1 / -1;
+}
+
+.booking-btn {
+    padding: 15px;
+    border: none;
+    border-radius: 30px;
+    background: #e5b65c;
+    color: #241a10;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+@media (max-width: 600px) {
+    #bookingForm {
+        grid-template-columns: 1fr;
+    }
+}
+

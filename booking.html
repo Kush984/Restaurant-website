@@ -46,64 +46,90 @@
 
       <form id="bookingForm">
 
+    <div class="form-group">
         <label for="name">Full Name</label>
         <input type="text" id="name"
-          placeholder="Enter your name" required>
+            placeholder="Enter your name" required>
+    </div>
 
+    <div class="form-group">
         <label for="phone">Phone Number</label>
         <input type="tel" id="phone"
-          placeholder="10 digit mobile number"
-          pattern="[0-9]{10}" maxlength="10" required>
+            placeholder="10 digit mobile number"
+            pattern="[0-9]{10}"
+            maxlength="10" required>
+    </div>
 
+    <div class="form-group">
         <label for="email">Email Address</label>
         <input type="email" id="email"
-          placeholder="Enter your email" required>
+            placeholder="Enter your email" required>
+    </div>
 
-        <div class="booking-row">
-          <div>
-            <label for="date">Booking Date</label>
-            <input type="date" id="date" required>
-          </div>
+    <div class="form-group">
+        <label for="date">Booking Date</label>
+        <input type="date" id="date" required>
+    </div>
 
-          <div>
-            <label for="time">Booking Time</label>
-            <select id="time" required>
-              <option value="">Select time</option>
-              <option>12:00 PM</option>
-              <option>01:00 PM</option>
-              <option>02:00 PM</option>
-              <option>06:00 PM</option>
-              <option>07:00 PM</option>
-              <option>08:00 PM</option>
-              <option>09:00 PM</option>
-            </select>
-          </div>
-        </div>
+    <div class="form-group">
+        <label for="time">Booking Time</label>
+        <select id="time" required>
+            <option value="">Select time</option>
+            <option>12:00 PM</option>
+            <option>01:00 PM</option>
+            <option>02:00 PM</option>
+            <option>06:00 PM</option>
+            <option>07:00 PM</option>
+            <option>08:00 PM</option>
+            <option>09:00 PM</option>
+        </select>
+    </div>
 
+    <div class="form-group">
         <label for="guests">Number of Guests</label>
         <select id="guests" required>
-          <option value="">Select guests</option>
-          <option value="1">1 Guest</option>
-          <option value="2">2 Guests</option>
-          <option value="3">3 Guests</option>
-          <option value="4">4 Guests</option>
-          <option value="5">5 Guests</option>
-          <option value="6">6 Guests</option>
-          <option value="7">7 Guests</option>
-          <option value="8">8 Guests</option>
+            <option value="">Select guests</option>
+            <option value="1">1 Guest</option>
+            <option value="2">2 Guests</option>
+            <option value="3">3 Guests</option>
+            <option value="4">4 Guests</option>
+            <option value="5">5 Guests</option>
+            <option value="6">6 Guests</option>
+            <option value="7">7 Guests</option>
+            <option value="8">8 Guests</option>
         </select>
+    </div>
 
-        <label for="request">Special Requests (Optional)</label>
+    <div class="form-group full-width">
+        <label for="request">
+            Special Requests (Optional)
+        </label>
         <textarea id="request"
-          placeholder="Any special request?"></textarea>
+            placeholder="Any special request?"></textarea>
+    </div>
+    <div class="booking-actions">
 
-        <button type="submit" class="booking-btn">
-          Confirm Booking
-        </button>
+    <button type="submit" class="booking-btn">
+        Confirm Booking
+    </button>
 
-      </form>
+    <button type="button" id="clearBookings">
+        Clear All Bookings
+    </button>
+
+</div>
+
+</form>
 
       <div id="bookingMessage" aria-live="polite"></div>
+      <section class="booking-records">
+    <h4>All Booking Records</h4>
+   
+
+
+
+    <div id="bookingList"></div>
+</section>
 
     </div>
   </main>
